@@ -1,0 +1,13 @@
+{%- comment -%}
+  Overrides the template's version so an empty filter object is a no-op.
+  Pages CMS saves a blank items filter as `filter: {}`, which Liquid treats
+  as truthy; the template then passes it to filterItems, which throws for
+  the missing property and fails the build. A filter with a mistyped field
+  still reaches filterItems and still throws.
+{%- endcomment -%}
+{%- include "design-system/block-intro.html" -%}
+
+{%- if block.filter != empty -%}
+  {%- assign blockItems = blockItems | filterItems: block.filter -%}
+{%- endif -%}
+{%- include "items.html", items: blockItems, horizontal: block.horizontal, masonry: block.masonry, image_aspect_ratio: image_aspect_ratio -%}
