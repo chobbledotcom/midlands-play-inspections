@@ -21,7 +21,7 @@ blocks:
   - dark: false
     compact: false
     content: >-
-      Written by [Luke](https://www.claudeusercontent.com/about/)
+      Written by [Luke](https://www.midlandplayinspections.co.uk/about/)
 
 
       Two new sections are up on the site. Guides is for the longer answers that
@@ -35,7 +35,7 @@ blocks:
 
       The first guide sits under Tags and paperwork and answers something I've
       been asked by venues as a hire operator: [do tested bouncy castles need a
-      tag?](https://www.claudeusercontent.com/guides/tags-and-paperwork/do-tested-bouncy-castles-need-a-tag/)
+      tag?](https://www.midlandplayinspections.co.uk/guides/tags-and-paperwork/do-tested-bouncy-castles-need-a-tag/)
 
 
       The short version is no. The law asks for an annual inspection by a
@@ -51,8 +51,8 @@ blocks:
 
 
       The first write-up is from my own business, [Best Party
-      Hire](https://www.claudeusercontent.com/clients/best-party-hire/), which
-      I've run since 2011. It has around 20 bouncy castles and 10 other
+      Hire](https://www.midlandplayinspections.co.uk/clients/best-party-hire/),
+      which I've run since 2011. It has around 20 bouncy castles and 10 other
       inflatables, and I test them myself through the year when the weather and
       the bookings allow.
 
@@ -75,9 +75,10 @@ blocks:
 
       If there's something about inspections or paperwork you've been meaning to
       ask, ring me on 07743 568812 or send it through the [contact
-      page](https://www.claudeusercontent.com/contact/). The useful questions
-      end up as guides. If you'd rather just get your kit inspected, it's £50
-      per inflatable with one blower and lead PAT tested free. My [prices
-      page](https://www.claudeusercontent.com/pricing/) has the rest.
+      page](https://www.midlandplayinspections.co.uk/contact/). The useful
+      questions end up as guides. If you'd rather just get your kit inspected,
+      it's £50 per inflatable with one blower and lead PAT tested free. My
+      [prices page](https://www.midlandplayinspections.co.uk/pricing/) has the
+      rest.
     type: markdown
 ---
