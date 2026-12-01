@@ -1,15 +1,22 @@
 ---
 name: Warwick
 meta_title: Bouncy Castle Inspections in Warwick
-meta_description: PIPA testing and RPII inflatable inspections in Warwick and the CV34 postcode. Mobile testing at your unit or storage, with free travel across Warwickshire.
-permalink: /bouncy-castle-inspections-warwick/
+meta_description: >-
+  RPII inflatable inspections in Warwick and CV34 by Luke (A10246). 8 miles from
+  my base, about 15 minutes, with no travel charge. £50 per inflatable.
+eleventyNavigation: {}
+no_index: false
 blocks:
-  - type: hero
+  - dark: false
+    compact: false
     badge: Warwickshire
-    content: |
+    content: >-
       # Bouncy castle inspections in Warwick
 
-      Warwick is about fifteen minutes from us, which makes it one of the easiest places on our list to get to at short notice.
+
+      Warwick is 8 miles from my base at Lighthorne Heath, about 15 minutes
+      away. It's one of the easiest places for me to get to at short notice, and
+      there's no travel charge.
     buttons:
       - text: Book an inspection
         href: /contact/
@@ -17,77 +24,93 @@ blocks:
       - text: See what it costs
         href: /pricing/
         variant: secondary
-
-  - type: split-callout
+    type: hero
+  - dark: false
+    compact: false
     subtitle: Getting to you
-    content: |
-      ## What we cover in Warwick
+    content: >-
+      ## Getting to Warwick
 
-      We come up the A452 or cut through Barford, depending on what the M40 is
-      doing. Either way it's a short run, so travel is free and a one-unit job is
-      perfectly worth booking on its own.
 
-      Warwick has a good spread of the kind of customer we work for. There are hire
-      companies working the town and the villages south of it, and there are schools,
-      scout huts and community centres that bought their own soft play a few years
-      back and have never had it looked at.
+      I come up the A452 or cut through Barford, depending on what the M40 is
+      doing. Either way it's a short run, so a one-unit job is worth booking on
+      its own. I inspect wherever your kit is kept, so it doesn't need loading
+      up.
+
+
+      I know the town from Best Party Hire, too. In February I set up for a
+      large event at Heathcote Community Centre.
+    reverse: false
     button:
       text: Check the full coverage map
       href: /areas-we-cover/
       variant: secondary
-    figure_icon: "hugeicons:truck-delivery"
+    figure_icon: hugeicons:truck-delivery
     figure_name: Warwick
-    figure_subtitle: Mobile inspections, we come to you
+    figure_subtitle: Mobile inspections, I come to you.
     figure_variant: primary
+    type: split-callout
+  - dark: false
+    compact: false
+    content: >-
+      ## What you get for £50
 
-  - type: markdown
-    content: |
-      ## Who books us in Warwick
 
-      Hire operators booking annual inspections, and a fair number of
-      CV34 schools and halls that own equipment outright and need something for the
-      health and safety file.
+      I'm Luke, RPII registered inspector A10246, trained by Nigel Davis, and I
+      do every inspection myself. A standard castle gets over 140 check points
+      against BS EN 14960-1:2019, including the measurements, every anchor
+      point, the seams, a manometer reading and the blower. The blower and lead
+      are PAT tested free on the same visit.
 
-      Whatever you've got, the inspection is the same: over 140 check points on
-      a standard castle, worked through against BS EN 14960-1:2019, with the tag
-      fitted before we leave and the report emailed within a few days. Units
-      outside the PIPA scheme get the equivalent inspection and the same report,
-      just without a tag.
 
-      Storage south of the river is a five minute detour for us. Say where the units are kept and we'll work it into the run.
+      You get a PDF report with photos within a few days. If a unit fails, the
+      report says exactly what's wrong and what will put it right. The fee
+      stands, but because Warwick is this close, the re-check after the repair
+      is usually free.
 
-  - type: icon-links
+
+      Ten or more units? A fleet day is £500, and in Warwick there's no travel
+      on top.
+    type: markdown
+  - dark: false
+    compact: false
     intro_content: |
       ## Before you book
     items:
-      - icon: "hugeicons:search-visual"
+      - icon: hugeicons:search-visual
         text: What an inspection actually covers
         url: /inflatable-testing/
-      - icon: "hugeicons:castle-01"
-        text: The equipment we test
+      - icon: hugeicons:castle-01
+        text: The equipment I inspect
         url: /what-we-inspect/
-      - icon: "hugeicons:money-01"
+      - icon: hugeicons:money-01
         text: Prices and fleet day rates
         url: /pricing/
-      - icon: "hugeicons:help-circle"
-        text: Questions we get asked most
+      - icon: hugeicons:help-circle
+        text: Common questions
         url: /faqs/
-      - icon: "hugeicons:maps-location-02"
-        text: Everywhere else we cover
+      - icon: hugeicons:maps-location-02
+        text: Everywhere else I cover
         url: /areas-we-cover/
-      - icon: "hugeicons:calendar-check-in-01"
+      - icon: hugeicons:calendar-check-in-01
         text: Book a date
         url: /contact/
-
-  - type: cta
-    content: |
+    type: icon-links
+  - dark: false
+    compact: false
+    content: >-
       ## Get a price for Warwick
 
-      Send a list of what you've got and roughly where it's stored, and you'll
-      get a fixed price and the next free date.
+
+      Tell me what you've got and where it's kept, by message or on 07743
+      568812, and I'll send a fixed price and my next free date.
     button:
       text: Get a price
       href: /contact/
       variant: secondary
       size: lg
+    type: cta
+permalink: /bouncy-castle-inspections-warwick/
+faqs: []
+gallery: []
 ---
