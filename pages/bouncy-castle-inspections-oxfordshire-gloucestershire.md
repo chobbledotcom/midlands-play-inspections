@@ -1,15 +1,24 @@
 ---
 name: Oxfordshire and Gloucestershire
 meta_title: Bouncy Castle Inspections in Oxfordshire and Gloucestershire
-meta_description: PIPA testing and RPII inflatable inspections across Oxfordshire and Gloucestershire, covering Banbury, Bicester, Oxford, Cheltenham, Gloucester and Cirencester.
-permalink: /bouncy-castle-inspections-oxfordshire-gloucestershire/
+meta_description: >-
+  RPII inflatable inspections in Oxfordshire and Gloucestershire by Luke
+  (A10246): Banbury, Bicester, Oxford, Cheltenham. £50 a unit, travel quoted up
+  front.
+eleventyNavigation: {}
+no_index: false
 blocks:
-  - type: hero
+  - dark: false
+    compact: false
     badge: Wider Midlands
-    content: |
+    content: >-
       # Bouncy castle inspections in Oxfordshire and Gloucestershire
 
-      South of us the M40 runs down to Banbury and Oxford, and the A429 heads into Gloucestershire, so we cover Banbury, Bicester, Oxford, Chipping Norton, Cheltenham, Gloucester and Cirencester.
+
+      From Lighthorne Heath the M40 runs south to Banbury, Bicester and Oxford,
+      and the Fosse Way and A429 take me down into the Cotswolds and
+      Gloucestershire. Neither county is Warwickshire, so travel here is always
+      quoted, as one figure, before you book.
     buttons:
       - text: Book an inspection
         href: /contact/
@@ -17,75 +26,101 @@ blocks:
       - text: See what it costs
         href: /pricing/
         variant: secondary
-
-  - type: split-callout
+    type: hero
+  - dark: false
+    compact: false
     subtitle: Getting to you
-    content: |
-      ## What we cover in Oxfordshire and Gloucestershire
+    content: >-
+      ## Close, middling and far
 
-      Banbury is genuinely close, about twenty-five minutes down the M40, and
-      gets treated much like a Warwickshire town. Oxford, Cheltenham and Gloucester
-      are longer runs and get planned as days.
 
-      The Cotswold end of this area is all village halls, country shows and school
-      fetes, and the operators serving it cover a lot of ground between bookings. It's
-      another patch where grouping units into one visit saves everybody money.
+      Banbury is the near end, 15 miles and about 22 minutes down the M40, so a
+      couple of units there is a sensible booking on its own. Moreton-in-Marsh
+      is 20 miles, about half an hour. Oxford (40 miles, about 50 minutes) and
+      Cheltenham (42 miles, about an hour and a quarter) are the long end.
+      Gloucester and Cirencester are further still, and I'd plan those around a
+      fleet day or two operators sharing the trip.
+
+
+      The Cotswold end has a lot of village halls, country shows and school
+      fetes spread over a wide area. If you know another operator near you,
+      booking the same day splits my travel between you.
+    reverse: false
     button:
       text: Check the full coverage map
       href: /areas-we-cover/
       variant: secondary
-    figure_icon: "hugeicons:truck-delivery"
+    figure_icon: hugeicons:truck-delivery
     figure_name: Oxfordshire and Gloucestershire
-    figure_subtitle: Mobile inspections, we come to you
+    figure_subtitle: Banbury 15 miles, about 22 minutes.
     figure_variant: primary
+    type: split-callout
+  - dark: false
+    compact: false
+    content: >-
+      ## Worth the drive?
 
-  - type: markdown
-    content: |
-      ## Who books us in Oxfordshire and Gloucestershire
 
-      Hire companies covering the M40 and Cotswold areas, plus schools,
-      country estates and event organisers with their own inflatables.
+      For one small unit in Gloucester, honestly, probably not. The travel can
+      cost more than the £50 inspection, and there may be an RPII inspector
+      nearer to you. Ask me anyway and I'll tell you straight. For a full store,
+      a fleet day at £500 plus the travel figure usually covers ten to twelve
+      units and works out well.
 
-      Whatever you've got, the inspection is the same: over 140 check points on
-      a standard castle, worked through against BS EN 14960-1:2019, with the tag
-      fitted before we leave and the report emailed within a few days. Units
-      outside the PIPA scheme get the equivalent inspection and the same report,
-      just without a tag.
 
-      Banbury is close enough for free travel. Everywhere else is quoted as a single figure up front.
+      Whoever books, the inspection is done by me: Luke, RPII registration
+      A10246, trained by Nigel Davis, and insured with GM Imber for £2 million
+      public liability and £2 million professional indemnity. I've run Best
+      Party Hire since 2011.
 
-  - type: icon-links
+
+      Each unit is measured and checked against BS EN 14960-1:2019, from the
+      anchor points and seams to a manometer pressure reading, and its blower
+      and lead are PAT tested at no extra cost. The written report follows by
+      email, photos included, a few days later. A unit that doesn't pass still
+      gets its full report listing each fault and the fix, and the fee is the
+      same either way.
+    type: markdown
+  - dark: false
+    compact: false
     intro_content: |
       ## Before you book
     items:
-      - icon: "hugeicons:search-visual"
+      - icon: hugeicons:search-visual
         text: What an inspection actually covers
         url: /inflatable-testing/
-      - icon: "hugeicons:castle-01"
-        text: The equipment we test
+      - icon: hugeicons:castle-01
+        text: The equipment I inspect
         url: /what-we-inspect/
-      - icon: "hugeicons:money-01"
+      - icon: hugeicons:money-01
         text: Prices and fleet day rates
         url: /pricing/
-      - icon: "hugeicons:help-circle"
-        text: Questions we get asked most
+      - icon: hugeicons:help-circle
+        text: Common questions
         url: /faqs/
-      - icon: "hugeicons:maps-location-02"
-        text: Everywhere else we cover
+      - icon: hugeicons:maps-location-02
+        text: Everywhere else I cover
         url: /areas-we-cover/
-      - icon: "hugeicons:calendar-check-in-01"
+      - icon: hugeicons:calendar-check-in-01
         text: Book a date
         url: /contact/
-
-  - type: cta
-    content: |
+    type: icon-links
+  - dark: false
+    compact: false
+    content: >-
       ## Get a price for Oxfordshire and Gloucestershire
 
-      Send a list of what you've got and roughly where it's stored, and you'll
-      get a fixed price and the next free date.
+
+      Give me your postcode and what's in the store, by message or on 07743
+      568812. You'll get the inspection price and the travel figure together, in
+      writing, before anything's booked.
     button:
       text: Get a price
       href: /contact/
       variant: secondary
       size: lg
+    type: cta
+permalink: /bouncy-castle-inspections-oxfordshire-gloucestershire/
+faqs: []
+gallery: []
 ---
