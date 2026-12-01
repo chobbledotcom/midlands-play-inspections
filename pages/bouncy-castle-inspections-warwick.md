@@ -57,10 +57,12 @@ blocks:
 
 
       I'm Luke, RPII registered inspector A10246, trained by Nigel Davis, and I
-      do every inspection myself. A standard castle gets over 140 check points
-      against BS EN 14960-1:2019, including the measurements, every anchor
-      point, the seams, a manometer reading and the blower. The blower and lead
-      are PAT tested free on the same visit.
+      do every inspection myself. There are over 140 things I check on a
+      standard castle, from the measurements and every anchor point to the
+      seams, a manometer reading and the blower, all against BS EN 14960-1:2019,
+      including the measurements, every anchor point, the seams, a manometer
+      reading and the blower. The blower and lead are PAT tested free on the
+      same visit.
 
 
       You get a PDF report with photos within a few days. If a unit fails, the
