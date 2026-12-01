@@ -17,7 +17,7 @@ blocks:
   - dark: false
     compact: false
     content: >-
-      Written by [Luke](https://www.claudeusercontent.com/about/)
+      Written by [Luke](https://www.midlandplayinspections.co.uk/about/)
 
 
       "Competent person" is the phrase you'll see in HSE's guidance on
@@ -120,18 +120,18 @@ blocks:
 
       A standard castle gets over 140 check points. The big ones are the
       structure and seams, the anchor points (my [anchoring
-      guide](https://www.claudeusercontent.com/guides/inflatable-safety-tests/how-should-a-bouncy-castle-be-anchored/)
+      guide](https://www.midlandplayinspections.co.uk/guides/inflatable-safety-tests/how-should-a-bouncy-castle-be-anchored/)
       has the figures), the [internal air
-      pressure](https://www.claudeusercontent.com/guides/inflatable-safety-tests/bouncy-castle-air-pressure-tests-what-we-check-and-why/),
+      pressure](https://www.midlandplayinspections.co.uk/guides/inflatable-safety-tests/bouncy-castle-air-pressure-tests-what-we-check-and-why/),
       and the blower and lead. The full list is on my [inspections
-      page](https://www.claudeusercontent.com/inflatable-testing/).
+      page](https://www.midlandplayinspections.co.uk/inflatable-testing/).
 
 
       It's £50 per inflatable, with one blower and lead PAT tested free, and the
       full price list is on my [prices
-      page](https://www.claudeusercontent.com/pricing/). Send me a list of your
-      units through the [contact
-      page](https://www.claudeusercontent.com/contact/) and I'll come back with
-      a fixed price in writing.
+      page](https://www.midlandplayinspections.co.uk/pricing/). Send me a list
+      of your units through the [contact
+      page](https://www.midlandplayinspections.co.uk/contact/) and I'll come
+      back with a fixed price in writing.
     type: markdown
 ---
