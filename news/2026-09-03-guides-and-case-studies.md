@@ -1,32 +1,83 @@
 ---
-name: Guides and case studies
-subtitle: New sections
-meta_title: New Guides Section and Case Studies Page
-meta_description: A new guides section opens with what a PIPA tag proves and
-  what the law actually asks for, and case studies collect longer write-ups
-  of jobs.
 thumbnail: /images/news/site-update-guides.svg
+name: New guides and my first inspection case study
+date: 2026-12-01
+subtitle: Guides and a first case study
+meta_title: New Guides and My First Inspection Case Study
+meta_description: >-
+  Luke on the new guides section, starting with whether a tested bouncy castle
+  needs a PIPA tag, and his first case study: an Airquee castle at 1.3 kPa.
+no_index: false
+faqs: []
+gallery: []
 blocks:
-  - type: include
+  - dark: false
+    compact: false
     file: news-post-header.html
-  - type: news-meta
-  - type: markdown
-    content: |
-      Two new sections went up today.
+    type: include
+  - dark: false
+    compact: false
+    type: news-meta
+  - dark: false
+    compact: false
+    content: >-
+      Written by [Luke](https://www.claudeusercontent.com/about/)
 
-      The first is Guides, which collects the longer explanations that do not
-      belong on a service page. It opens with a single entry under Tags and
-      paperwork, called Do tested bouncy castles need a tag? The short version
-      is that the law asks for an annual inspection by a competent person
-      rather than for a tag, and that the tag is what lets a venue check the
-      inspection without ringing you first. If you have ever been asked for a
-      tag by a school and wondered what they were actually checking, that page
-      is the answer.
 
-      The second is case studies, which holds the write-ups that outgrow a blog
-      post. There is one up already, from a fleet day, and more will follow as
-      jobs happen and as the people we test for are happy to be named.
+      Two new sections are up on the site. Guides is for the longer answers that
+      don't fit on a service page. Case studies is for write-ups of real
+      inspections: the units, what I checked, the readings and anything that
+      failed.
 
-      If there is a question you have been meaning to ask about inspection
-      paperwork, send it over. It might end up as the next guide.
+
+      ## The first guide: does a tested castle need a tag?
+
+
+      The first guide sits under Tags and paperwork and answers something I've
+      been asked by venues as a hire operator: [do tested bouncy castles need a
+      tag?](https://www.claudeusercontent.com/guides/tags-and-paperwork/do-tested-bouncy-castles-need-a-tag/)
+
+
+      The short version is no. The law asks for an annual inspection by a
+      competent person, and HSE's guidance HSG175 is where that expectation
+      comes from. A PIPA tag is one way of showing the inspection happened,
+      because a venue can look the number up without ringing you. I'm RPII
+      registered (A10246) and I don't fit PIPA tags. Every unit I inspect gets a
+      PDF report with photos instead, which does the same job when a school or a
+      venue asks to see your paperwork.
+
+
+      ## The first case study: my own fleet
+
+
+      The first write-up is from my own business, [Best Party
+      Hire](https://www.claudeusercontent.com/clients/best-party-hire/), which
+      I've run since 2011. It has around 20 bouncy castles and 10 other
+      inflatables, and I test them myself through the year when the weather and
+      the bookings allow.
+
+
+      The case study follows an Airquee adult castle. The air pressure read 1.3
+      kPa against the 1 kPa minimum I was checking it against, the stitching and
+      artwork were in good condition, and the inflation tube measured over the
+      1.2 metres it needs. The first test took an hour because I was filming and
+      taking photos as I went. The next one took 20 minutes, which is about
+      right for a simple castle. I PAT tested the blower and fly lead on the
+      same visit.
+
+
+      Write-ups of other operators' inspections will follow as the jobs happen,
+      and only when they're happy to be named.
+
+
+      ## Got a question for the next guide?
+
+
+      If there's something about inspections or paperwork you've been meaning to
+      ask, ring me on 07743 568812 or send it through the [contact
+      page](https://www.claudeusercontent.com/contact/). The useful questions
+      end up as guides. If you'd rather just get your kit inspected, it's £50
+      per inflatable with one blower and lead PAT tested free. My [prices
+      page](https://www.claudeusercontent.com/pricing/) has the rest.
+    type: markdown
 ---
