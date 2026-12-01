@@ -1,41 +1,47 @@
 ---
+navigationParent: Inspections
 name: Areas We Cover
 meta_title: Bouncy Castle Inspections Across Warwickshire & the Midlands
-meta_description: Mobile inflatable inspections across Warwickshire and the
-  Midlands, covering Coventry, Leicester, Northampton, Worcester, Derby,
-  Nottingham and beyond.
-permalink: /areas-we-cover/
-navigationParent: Inspections
+meta_description: >-
+  RPII inflatable inspections across Warwickshire, the East and West Midlands,
+  Oxfordshire, Gloucestershire and Milton Keynes. Free travel in Warwickshire.
 eleventyNavigation:
-  key: Areas We Cover
   parent: Inspections
+  key: Areas We Cover
   order: 2
+no_index: false
 blocks:
-  - type: hero
-    dark: false
+  - dark: false
     compact: false
     badge: Coverage
-    content: |-
+    content: >-
       # Mobile inspections across the Midlands
 
-      We come to your unit, yard or storage. We're based in Warwickshire, we're
-      out most days across the Midlands, and we'll travel further for a fleet
-      day. Every town below has its own page with the local detail on it.
-  - type: split-icon-links
-    dark: false
+
+      I come to your unit, yard or storage. I'm Luke, an RPII registered
+      inspector (A10246), based at Lighthorne Heath in Warwickshire, where
+      travel is free. I also cover the East and West Midlands, plus Oxfordshire,
+      Gloucestershire and Milton Keynes. Every area below has its own page with
+      the distance and the travel terms.
+    buttons: []
+    type: hero
+  - dark: false
     compact: false
     subtitle: Home turf
-    content: |-
+    content: >-
       ## South Warwickshire
 
-      We're at Lighthorne Heath, just off junction 12 of the M40, so this is the
-      patch we're on most weeks. Travel is free throughout it and a single unit
-      is worth booking on its own. You don't need to wait until you've got a
-      fleet stacked up before it's worth our while.
 
-      Southam is ten minutes away and Leamington about twenty. Rugby is the
-      long end of it at around thirty-five, so that one is worth grouping if you
-      can.
+      I'm at Lighthorne Heath, just off junction 12 of the M40, so this is home
+      ground. Best Party Hire has been taking castles round these towns since
+      2011, so these are roads I know.
+
+
+      Travel is free across Warwickshire, so a single unit is worth booking on
+      its own at £50. You don't need to wait until you've got a fleet. Southam
+      is ten minutes away, Leamington about twenty and Stratford about 24. Rugby
+      is the long end at around thirty-five minutes, so if you can, group it
+      with another job nearby.
     reverse: false
     button:
       text: Book a date
@@ -60,24 +66,23 @@ blocks:
       - icon: hugeicons:location-01
         text: Rugby
         url: /bouncy-castle-inspections-rugby/
-  - type: split-icon-links
-    dark: false
+    type: split-icon-links
+  - dark: false
     compact: false
     subtitle: Up the A46
     content: >-
       ## Coventry and north Warwickshire
 
 
-      Coventry has more inflatable hire companies in it than anywhere else we
-      cover, and it's about half an hour up the A46. Travel is quoted as a
-      single figure up front, and because there are so many operators in one
-      place it's the easiest city to share a fleet day in and split that cost.
+      Coventry is about half an hour up the A46. It's in the West Midlands, not
+      Warwickshire, so travel is quoted as a single figure up front. If you know
+      another operator in the city, sharing a fleet day splits that cost between
+      you.
 
 
-      Nuneaton, Bedworth and Atherstone sit at the top of the county, so travel
-      is free, and they usually get done together on one run. If you're up
-      there, ask when that day is next scheduled rather than booking a trip of
-      your own.
+      Nuneaton, Bedworth and Atherstone are at the top of Warwickshire, so
+      travel there is free. Bedworth is 26.5 miles, about 40 minutes. When I've
+      got work up that end, I'll try to put nearby jobs on the same day.
     reverse: true
     button:
       text: Ask about a shared day
@@ -96,30 +101,23 @@ blocks:
       - icon: hugeicons:location-01
         text: Atherstone
         url: /bouncy-castle-inspections-atherstone/
-  - type: split-icon-links
-    dark: false
+    type: split-icon-links
+  - dark: false
     compact: false
     subtitle: M42 and M5
     content: >-
       ## Birmingham and west
 
 
-      Birmingham is about forty-five minutes up the M40 and M42, and travel
-      across the West Midlands is quoted as a single figure up front. The fleets
-      we see out this way tend to
-
-      be bigger and worked harder than the rural ones, which shows in the seams
-
-      and the anchor patches.
+      Birmingham is about forty-five minutes up the M40 and M42, with Solihull
+      on the way. Travel across the West Midlands is quoted as a single figure
+      up front.
 
 
       Redditch, Bromsgrove and Halesowen are further round and work best as a
-
-      fleet day or shared with another operator nearby. Halesowen in particular
-
-      is far enough that a single small unit is hard to justify, and we'd rather
-
-      say so than take the booking.
+      fleet day, or shared with another operator nearby. Halesowen in particular
+      is far enough that the travel on a single small unit can cost more than
+      the inspection, and I'd rather tell you that than take the booking.
     reverse: false
     button:
       text: Get a fleet price
@@ -141,21 +139,22 @@ blocks:
       - icon: hugeicons:location-01
         text: Halesowen
         url: /bouncy-castle-inspections-halesowen/
-  - type: split-icon-links
-    dark: false
+    type: split-icon-links
+  - dark: false
     compact: false
-    subtitle: Regular runs
-    content: |-
+    subtitle: Further afield
+    content: >-
       ## The wider Midlands
 
-      These are the counties we plan proper days around, usually for one decent
-      fleet or a couple of operators sharing the trip. Travel is quoted as a
-      single figure up front rather than a per-mile total you find out about
-      afterwards, and it gets split if two operators in the same town book the
-      same day.
 
-      If you're in one of these areas, ask when we're next passing. It's often
-      sooner than you'd think.
+      These are worth planning a proper day around: one decent fleet, or a
+      couple of operators sharing the trip. A fleet day is £500 plus travel and
+      typically covers ten to twelve units, with a PDF report for each.
+
+
+      Travel is quoted as a single figure up front, not a per-mile total you
+      find out about afterwards, and it gets split if two operators in the same
+      area book the same day.
     reverse: true
     button:
       text: Ask about your area
@@ -180,19 +179,19 @@ blocks:
       - icon: hugeicons:maps-location-02
         text: Derbyshire and Nottinghamshire
         url: /bouncy-castle-inspections-derbyshire-nottinghamshire/
-  - type: callout
-    dark: false
+    type: split-icon-links
+  - dark: false
     compact: false
     variant: info
     icon: hugeicons:truck-delivery
     name: Outside the Midlands?
-    content: |-
-      We'll travel nationally for a full fleet day where it makes sense for both
-      of us. Get in touch with what you've got and roughly where you are, and
-      we'll tell you honestly whether we're the right people or whether there's
-      an inspector closer to you worth calling first.
-  - type: stats
-    dark: false
+    content: >-
+      I'll travel further for a full fleet day where it makes sense for both of
+      us. Tell me what you've got and roughly where you are, and I'll tell you
+      honestly whether I'm the right person or whether there's an inspector
+      closer to you worth calling first.
+    type: callout
+  - dark: false
     compact: false
     items:
       - value: Free
@@ -203,18 +202,22 @@ blocks:
         label: A week in season
       - value: UK-wide
         label: For fleet days
-  - type: cta
-    dark: false
+    type: stats
+  - dark: false
     compact: false
-    content: |-
-      ## Not sure if we come to you?
+    content: >-
+      ## Not sure if I come to you?
 
-      Just ask. Tell us your postcode and what you've got, and we'll give you a
-      straight answer and a price.
+
+      Just ask. Send me your postcode and a list of what you've got, or ring
+      07743 568812, and you'll get a straight answer and a fixed price.
     button:
       text: Check your postcode
       href: /contact/
       variant: secondary
       size: lg
-no_index: false
+    type: cta
+permalink: /areas-we-cover/
+faqs: []
+gallery: []
 ---
