@@ -47,7 +47,7 @@ blocks:
       variant: secondary
     figure_icon: hugeicons:truck-delivery
     figure_name: Warwick
-    figure_subtitle: Mobile inspections, I come to you.
+    figure_subtitle: "Warwick: 8 miles, about 15 minutes away."
     figure_variant: primary
     type: split-callout
   - dark: false
