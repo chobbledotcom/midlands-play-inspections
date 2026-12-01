@@ -33,7 +33,6 @@ blocks:
     collection: clients
     horizontal: false
     masonry: false
-    filter: {}
     image_aspect_ratio: 4/3
     type: items
   - dark: false
