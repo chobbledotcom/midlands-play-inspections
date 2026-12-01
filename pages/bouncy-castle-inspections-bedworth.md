@@ -1,15 +1,22 @@
 ---
 name: Bedworth
 meta_title: Bouncy Castle Inspections in Bedworth
-meta_description: PIPA testing and RPII inflatable inspections in Bedworth and the CV12 postcode. Mobile testing at your storage, with free travel across Warwickshire.
-permalink: /bouncy-castle-inspections-bedworth/
+meta_description: >-
+  RPII inflatable inspections in Bedworth and CV12 by Luke (A10246). £50 per
+  unit, and no travel charge as Bedworth is in Warwickshire.
+eleventyNavigation: {}
+no_index: false
 blocks:
-  - type: hero
+  - dark: false
+    compact: false
     badge: Warwickshire
-    content: |
+    content: >-
       # Bouncy castle inspections in Bedworth
 
-      Bedworth sits between Coventry and Nuneaton, about thirty-five minutes from us, and it usually gets done alongside one or the other.
+
+      Bedworth is 26.5 miles from my base at Lighthorne Heath, about 40 minutes
+      by road. It's in Warwickshire, so there's no travel charge, whether I'm
+      coming for one castle or a full fleet day.
     buttons:
       - text: Book an inspection
         href: /contact/
@@ -17,75 +24,98 @@ blocks:
       - text: See what it costs
         href: /pricing/
         variant: secondary
-
-  - type: split-callout
+    type: hero
+  - dark: false
+    compact: false
     subtitle: Getting to you
-    content: |
-      ## What we cover in Bedworth
+    content: >-
+      ## What I cover in Bedworth
 
-      CV12 is small enough that we rarely make a dedicated trip for it, which
-      is good news rather than bad. It means a Bedworth job almost always attaches to
-      a Coventry or Nuneaton day, and the travel is free either way.
 
-      The town has the community centres, working men's clubs and school fields that
-      put on the sort of events inflatables get hired for, and the operators serving
-      them are mostly based in Coventry or Nuneaton rather than Bedworth itself.
+      All of CV12. I come to wherever your kit is stored, whether that's a unit,
+      a garage or a yard, and inspect it there, so nothing has to be loaded up
+      and driven to me.
+
+
+      Bedworth is part of Nuneaton and Bedworth borough, which is Warwickshire,
+      so travel is free. Coventry, a few miles south, is in the West Midlands.
+      If your store is over that boundary, travel is quoted as a single figure
+      up front instead. When I've got work in Nuneaton or Coventry, I'll try to
+      put Bedworth jobs on the same day.
+    reverse: false
     button:
       text: Check the full coverage map
       href: /areas-we-cover/
       variant: secondary
-    figure_icon: "hugeicons:truck-delivery"
+    figure_icon: hugeicons:truck-delivery
     figure_name: Bedworth
     figure_subtitle: Mobile inspections, we come to you
     figure_variant: primary
+    type: split-callout
+  - dark: false
+    compact: false
+    content: >-
+      ## How an inspection works
 
-  - type: markdown
-    content: |
-      ## Who books us in Bedworth
 
-      Hire operators covering the Coventry and Nuneaton corridor, plus
-      Bedworth schools and community venues with equipment of their own.
+      I'm Luke, an RPII registered inspector (A10246), trained by Nigel Davis.
+      I've run Best Party Hire since 2011 and inspect its 30 or so inflatables
+      myself.
 
-      Whatever you've got, the inspection is the same: over 140 check points on
-      a standard castle, worked through against BS EN 14960-1:2019, with the tag
-      fitted before we leave and the report emailed within a few days. Units
-      outside the PIPA scheme get the equivalent inspection and the same report,
-      just without a tag.
 
-      Free travel, and Bedworth slots onto a Coventry or Nuneaton run without adding anything to the price.
+      A standard castle gets over 140 check points against BS EN 14960-1:2019,
+      including the platform heights, the anchor points, the seams, a pressure
+      reading and the blower. The blower and its lead are PAT tested free. You
+      get a PDF report with photos within a few days. If something fails, the
+      report says what's wrong and what will put it right. The fee still stands,
+      and a re-check after the repair is usually free if I'm in the area.
 
-  - type: icon-links
+
+      It's £50 per inflatable, or £500 for a fleet day of ten to twelve units,
+      with no travel on top in Bedworth. One honest limit: I'm 40 minutes away
+      and work on my own, so if you need a same-day re-check before an event,
+      ring early and I'll tell you straight if I can make it.
+    type: markdown
+  - dark: false
+    compact: false
     intro_content: |
       ## Before you book
     items:
-      - icon: "hugeicons:search-visual"
+      - icon: hugeicons:search-visual
         text: What an inspection actually covers
         url: /inflatable-testing/
-      - icon: "hugeicons:castle-01"
-        text: The equipment we test
+      - icon: hugeicons:castle-01
+        text: The equipment I inspect
         url: /what-we-inspect/
-      - icon: "hugeicons:money-01"
+      - icon: hugeicons:money-01
         text: Prices and fleet day rates
         url: /pricing/
-      - icon: "hugeicons:help-circle"
-        text: Questions we get asked most
+      - icon: hugeicons:help-circle
+        text: Common questions
         url: /faqs/
-      - icon: "hugeicons:maps-location-02"
-        text: Everywhere else we cover
+      - icon: hugeicons:maps-location-02
+        text: Everywhere else I cover
         url: /areas-we-cover/
-      - icon: "hugeicons:calendar-check-in-01"
+      - icon: hugeicons:calendar-check-in-01
         text: Book a date
         url: /contact/
-
-  - type: cta
-    content: |
+    type: icon-links
+  - dark: false
+    compact: false
+    content: >-
       ## Get a price for Bedworth
 
-      Send a list of what you've got and roughly where it's stored, and you'll
-      get a fixed price and the next free date.
+
+      Send me a list of what you've got and where it's stored, or ring me on
+      07743 568812. You'll get a fixed price with no travel charge, and my next
+      free date.
     button:
       text: Get a price
       href: /contact/
       variant: secondary
       size: lg
+    type: cta
+permalink: /bouncy-castle-inspections-bedworth/
+faqs: []
+gallery: []
 ---
