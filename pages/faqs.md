@@ -1,84 +1,67 @@
 ---
 name: FAQs
 meta_title: Inflatable Inspection FAQs
-meta_description: Answers on PIPA tags, RPII inspectors, BS EN 14960, how often
-  bouncy castles need testing, what the law requires and what venues and schools
-  ask to see.
-permalink: /faqs/
+meta_description: >-
+  Answers on RPII inspections, PIPA tags, BS EN 14960-1:2019, how often to test,
+  what the law requires and what venues ask to see. From Luke (A10246).
 eleventyNavigation:
   key: FAQs
   order: 8
+no_index: false
 blocks:
-  - type: hero
-    dark: false
+  - dark: false
     compact: false
     badge: Questions
-    content: |-
+    content: >-
       # Frequently asked questions
 
-      These are the things operators, schools and venue managers ask us most.
-      If yours isn't here, just ask. We don't charge for answering the phone.
-  - type: faqs
-    dark: false
+
+      Straight answers to the questions hire operators, schools and venues tend
+      to have about inspections. If yours isn't here, ring me. I don't charge
+      for answering the phone.
+    buttons: []
+    type: hero
+  - dark: false
     compact: false
     items:
       - question: Do bouncy castles legally have to be tested?
         answer: >-
           If you hire them out commercially, yes. Health and safety law requires
-
-          equipment offered to the public for hire or reward to have in-service
-
-          safety inspections, and HSE guidance expects amusement devices to be
-
-          checked **annually by a competent person**.
+          equipment offered to the public for hire or reward to be kept safe,
+          and HSE guidance expects inflatables to be inspected **annually by a
+          competent person**.
 
 
-          There isn't a single line of statute that says "bouncy castles must be
-
-          PIPA tested". The duty comes from the Health and Safety at Work Act
-          and
-
-          PUWER, with the detail set out in HSE's guidance, HSG175. PIPA is one
-          of
-
-          two inspection schemes named in that guidance, which is why it's the
-
-          proof most venues ask for.
+          No statute says "bouncy castles must be PIPA tested". The duty comes
+          from the Health and Safety at Work Act and PUWER, with the detail in
+          HSE's guidance, HSG175. PIPA is one of the schemes that guidance
+          names, which is why some venues ask for a PIPA tag. An RPII inspection
+          to the same standard, with a PDF report, is the same inspection and
+          should be accepted.
       - question: What's the difference between PIPA and RPII?
         answer: >-
           **RPII**, the Register of Play Inspectors International, registers the
-
-          *person*. It's how you check that an inspector is qualified and
-          current.
-
-
-          **PIPA** is the *scheme* for inflatable play specifically. It sets the
-
-          inspection framework, runs the tag database, and holds inspectors to
-          its
-
-          rules. A PIPA inspector is RPII registered; not everything an RPII
-
-          inspector tests carries a PIPA tag.
+          *person*. It's how you check an inspector is qualified and current. My
+          registration number is A10246.
 
 
-          In short: RPII says who we are, PIPA says what your unit has been
+          **PIPA** is a *scheme* for inflatable play. It runs the tag database,
+          and PIPA inspectors fix a numbered tag to each unit they pass.
 
-          through.
+
+          I do RPII inspections, and instead of a tag each unit gets its own PDF
+          report. Both are inspections against BS EN 14960-1:2019, so the report
+          shows the same thing a tag does, with the readings and photos as well.
       - question: What is BS EN 14960?
         answer: >-
           BS EN 14960-1:2019 is the British and European standard for inflatable
-
-          play equipment, covering safety requirements and test methods. It's
-          what sets the
-
-          numbers we measure against: wall heights, anchor point strength,
-          netting
-
-          mesh sizes, entrapment gaps, operating pressures and so on.
+          play equipment, covering safety requirements and test methods. It sets
+          the numbers I measure against: wall heights, anchor point strength,
+          netting mesh sizes, entrapment gaps and operating pressure (1 kPa
+          minimum for most castles with a bouncing bed).
 
 
-          When you see "tested to EN 14960" on a report, that's the yardstick.
+          When a report says "inspected to BS EN 14960", that's the yardstick.
       - question: Am I covered if I only use my castle at home?
         answer: >-
           A privately owned inflatable used only by your own family isn't hired
@@ -98,63 +81,51 @@ blocks:
     intro_content: |+
       ## The law and the schemes
 
-  - type: faqs
-    dark: false
+    type: faqs
+  - dark: false
     compact: false
     items:
       - question: How often does an inflatable need inspecting?
         answer: >-
-          Every twelve months. The inspection remains valid for 12 months from
-          the inspection date and must be renewed before it expires.
+          Every twelve months. The inspection is valid for 12 months from the
+          inspection date and needs renewing before it runs out.
 
 
-          Book slightly early rather than slightly late, because a tag that
-          expires
-
-          mid-season is a booking you can't take.
+          Book a little early rather than late, because an inspection that runs
+          out mid-season means bookings you can't take.
       - question: How long does an inspection take?
         answer: >-
-          A standard children's castle takes around 30 minutes to an hour.
-          Larger
-
-          units, obstacle courses and anything with a lot of netting take
-          longer.
-
-          On a fleet day we'll usually get through eight to twelve units
-          depending
-
-          on size and how the store is laid out.
+          A simple castle takes me about 20 minutes. Bigger units, obstacle
+          courses and anything with a lot of netting take longer. A fleet day
+          covers ten to twelve units, depending on size and how the store is
+          laid out, and costs £500 ([full prices
+          here](https://www.midlandplayinspections.co.uk/pricing/)).
 
 
-          Having units accessible and roughly in order makes a real difference
-          to
-
-          how many we can do.
+          Having units easy to get at and roughly in order makes a real
+          difference to how many I can do.
       - question: When do I get the report?
-        answer: Within a few days, by email, as a PDF. You're covered for bookings
-          immediately, and the report is the paperwork that follows.
+        answer: >-
+          Within a few days, by email, as a PDF for each unit, with the readings
+          and photos. If a unit fails, I'll tell you on the day rather than
+          leave you to find out from the report.
       - question: How does someone check my test?
-        answer: You’ll receive a PDF inspection report that you can send by email to
+        answer: >-
+          You’ll receive a PDF inspection report that you can send by email to
           customers, venues or insurers. If you use a BCN website, you can also
           upload it through the back end so a visible test certificate appears
           on your website.
       - question: Do you inspect in winter?
         answer: >-
-          Winter is the best time to do it. Your equipment isn't earning, we've
-          got
-
-          more availability, and you start the season with everything in date.
-          We
-
-          need a dry indoor space big enough to inflate the unit, so a village
-          hall,
-
-          a barn or a decent-sized unit all work.
+          Yes, and it's a good time to do it. Your kit isn't earning, and you
+          start the season with everything in date. I need a dry indoor space
+          big enough to inflate the unit, so a village hall, a barn or a
+          decent-sized industrial unit all work.
     intro_content: |+
       ## Tags, reports and timing
 
-  - type: faqs
-    dark: false
+    type: faqs
+  - dark: false
     compact: false
     items:
       - question: What should I ask a hire company to show me?
@@ -167,88 +138,57 @@ blocks:
           dimensions match the inflatable that has arrived.
       - question: A hirer says their unit doesn't need a tag. Is that right?
         answer: >-
-          Yes. A PIPA tag is not a legal requirement. What is required is a
-          current annual safety inspection carried out by a competent person to
-          the applicable requirements of BS EN 14960. Ask to see the inspection
-          report and check that it matches the inflatable supplied.
+          Yes. A PIPA tag isn't a legal requirement. What the law wants is a
+          current yearly inspection, by someone competent, to BS EN 14960. Ask
+          to see the inspection report and check it matches the inflatable
+          supplied. My [guide to
+          tags](https://www.midlandplayinspections.co.uk/guides/tags-and-paperwork/do-tested-bouncy-castles-need-a-tag/)
+          goes into more detail.
 
 
           "It doesn't need testing" with nothing to show you is a different
-          answer,
-
-          and not a good one.
+          answer, and not a good one.
       - question: Can you inspect equipment we own ourselves?
         answer: >-
           Yes. Schools, nurseries, holiday parks, soft play centres and councils
-          all
-
-          book us directly for equipment they own rather than hire. Same
-          inspection,
-
-          same report, and it goes straight into your health and safety file.
+          can all book me for inflatables they own rather than hire. It's the
+          same inspection and the same report, ready for your health and safety
+          file.
     intro_content: |+
       ## For schools, councils and venues
 
-  - type: faqs
-    dark: false
+    type: faqs
+  - dark: false
     compact: false
     items:
       - question: Can you test a unit imported from overseas?
         answer: >-
-          Usually, but go in expecting some remedial work. Plenty of imported
-
-          inflatables are built to something the manufacturer has understood as
-          EN
-
-          14960 rather than to the standard itself, and the things that most
-          often
-
-          come up are wall heights, anchor point strength and the size of the
-          gaps
-
-          round netting and arches.
+          Usually, but expect some remedial work. Some imported inflatables are
+          built to the manufacturer's reading of EN 14960 rather than the
+          standard itself, and the usual problems are wall heights, anchor point
+          strength and the size of gaps round netting and arches.
 
 
-          None of that is a reason not to buy abroad. It is a reason to get an
-
-          initial inspection done before the unit takes a booking, so you find
-          out
-
-          on your own time rather than a week before a school fete.
+          That's no reason not to buy abroad. It is a reason to get an initial
+          inspection before the unit takes a booking, so you find out in your
+          own time rather than a week before a school fete.
       - question: Do you do repairs?
         answer: >-
-          We inspect, we don't currently repair. If something fails we'll tell
-          you exactly what
-
-          it is, why it matters and what will put it right, and we'll point you
-          at a
-
-          repairer who can do that particular job properly.
+          I inspect, I don't repair. If something fails, I'll explain the fault,
+          the risk it carries and the fix, and point you to a repairer who can
+          do that job properly.
 
 
-          Once the work is done we re-check the unit and tag it, usually without
-          a
-
-          second full inspection fee. The reason we don't do both is that an
-
-          inspector who repairs the thing he has just failed is marking his own
-
-          homework, and we would rather not be in that position.
+          Once the work's done I re-check the unit, usually without a second
+          full inspection fee. The reason I don't do both is that an inspector
+          who repairs the thing he's just failed is marking his own homework.
       - question: What about sealed air inflatables?
         answer: >-
-          They still need inspecting if you hire them out,  they sit outside
-          the
-
-          PIPA scheme a RPII test is better here, so they get a bespoke
-          inspection rather than a tag. Sealed
-
-          units are a specialist item and the inspection looks at the design and
-          the
-
-          maintenance history as well as the condition, so send us the make,
-          model
-
-          and any paperwork you have before booking.
+          They still need inspecting if you hire them out. They're outside the
+          PIPA scheme, so they get an RPII inspection and a report written for
+          that unit. Sealed units are specialist kit, and the inspection looks
+          at the design and maintenance history as well as the condition, so
+          send me the make, model and any paperwork before booking.
       - question: My unit came without an operating manual. Does that matter?
         answer: >-
           It matters more than most people expect. The manufacturer's operating
@@ -270,34 +210,36 @@ blocks:
           inspection rather than finding out on the day.
       - question: How do I check you're actually qualified?
         answer: >-
-          Ask for the registration number and look it up yourself. RPII
-          registration
+          Ask for the registration number and look it up yourself. Mine is
+          A10246, and RPII registration can be checked at
+          [playinspectors.com](http://playinspectors.com). My training and
+          insurance are on the [About
+          page](https://www.midlandplayinspections.co.uk/about/). Do the same
+          for anybody else quoting you.
 
-          is checkable at playinspectors.com and PIPA inspectors are listed on
-          the
 
-          PIPA site. Do it for us and do it for anybody else quoting you.
-
-
-          The same goes the other way round. If a venue asks you to prove your
-          units
-
-          are inspected, give them the tag numbers and test PDFs without fuss.
-          That is what they are for.
+          It works the other way round too. If a venue asks you to prove your
+          units are inspected, send them the PDF reports without fuss. That's
+          what they're for.
     intro_content: |+
       ## Awkward units and awkward situations
 
-  - type: cta
-    dark: false
+    type: faqs
+  - dark: false
     compact: false
-    content: |-
+    content: >-
       ## Still got a question?
 
-      Ask away. We'd rather spend ten minutes on the phone than have you guess.
+
+      Ask away. I'd rather spend ten minutes on the phone than have you guess.
+      Ring 07743 568812 or send me a message.
     button:
       text: Get in touch
       href: /contact/
       variant: secondary
       size: lg
-no_index: false
+    type: cta
+permalink: /faqs/
+faqs: []
+gallery: []
 ---
