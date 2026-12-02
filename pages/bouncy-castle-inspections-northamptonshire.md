@@ -1,91 +1,122 @@
 ---
 name: Northamptonshire and Milton Keynes
-meta_title: Bouncy Castle Inspections in Northamptonshire and Milton Keynes
-meta_description: PIPA testing and RPII inflatable inspections across Northamptonshire and Milton Keynes, covering Northampton, Daventry, Kettering, Corby and Wellingborough.
-permalink: /bouncy-castle-inspections-northamptonshire/
+meta_title: Bouncy Castle Inspections in Northants and Milton Keynes
+meta_description: >-
+  RPII inflatable inspections in Northamptonshire and Milton Keynes by Luke
+  (A10246): Daventry, Northampton, MK. £50 a unit, travel quoted.
+eleventyNavigation: {}
+no_index: false
 blocks:
-  - type: hero
+  - dark: false
+    compact: false
     badge: Wider Midlands
-    content: |
+    content: >-
       # Bouncy castle inspections in Northamptonshire and Milton Keynes
 
-      Northamptonshire runs south-east from us down the A45 and M1, and we cover Northampton, Daventry, Towcester, Kettering, Corby, Wellingborough and Milton Keynes.
+
+      Northamptonshire starts just east of Warwickshire, and Daventry is only 19
+      miles from me, about 34 minutes. Northampton and Milton Keynes are both
+      just under the hour. Neither county is free travel, so I'll give you the
+      travel cost in writing before you book.
     buttons:
       - text: Book an inspection
         href: /contact/
         variant: primary
-      - text: See what it costs
+      - text: Northants prices.
         href: /pricing/
         variant: secondary
-
-  - type: split-callout
+    type: hero
+  - dark: false
+    compact: false
     subtitle: Getting to you
-    content: |
-      ## What we cover in Northamptonshire and Milton Keynes
+    content: >-
+      ## Near end, far end
 
-      Daventry is the near end and can sometimes be picked up on a Rugby day.
-      Northampton and everything beyond it is planned properly, usually as a full day
-      with several operators' units in it or one decent-sized fleet.
 
-      Milton Keynes is at the far edge of what we cover regularly. It's perfectly
-      doable, but it wants to be worth the trip for both of us, so it's a fleet day
-      rather than a single castle.
+      Daventry is close enough that two or three units can be worth a trip by
+      themselves. Northampton is 44 miles (about 58 minutes) and Milton Keynes
+      43 miles (about 59 minutes), and for those I'd plan a fleet day, or put
+      two operators' units on the same day so the travel is shared. Towcester,
+      Kettering, Corby and Wellingborough are covered too, on the same terms.
+
+
+      If you've only got one small unit in Milton Keynes, the travel will likely
+      come to more than the £50 inspection, and an RPII inspector nearer to you
+      could well be cheaper. I'd rather say that up front.
+    reverse: false
     button:
       text: Check the full coverage map
       href: /areas-we-cover/
       variant: secondary
-    figure_icon: "hugeicons:truck-delivery"
+    figure_icon: hugeicons:truck-delivery
     figure_name: Northamptonshire and Milton Keynes
-    figure_subtitle: Mobile inspections, we come to you
+    figure_subtitle: Daventry 19 miles, Northampton 44.
     figure_variant: primary
+    type: split-callout
+  - dark: false
+    compact: false
+    content: >-
+      ## On the day
 
-  - type: markdown
-    content: |
-      ## Who books us in Northamptonshire and Milton Keynes
 
-      Hire companies working the M1 corridor, plus schools, scout groups
-      and community venues across the county.
+      I'll come to your store or yard and work through everything against BS EN
+      14960-1:2019. On a castle that means the platform and wall heights, every
+      anchor point, the seams and a manometer reading. On an obstacle course,
+      every section gets the same attention, including the tunnels, climbing
+      walls and slide exits. Each blower is PAT tested with its lead at no
+      charge.
 
-      Whatever you've got, the inspection is the same: over 140 check points on
-      a standard castle, worked through against BS EN 14960-1:2019, with the tag
-      fitted before we leave and the report emailed within a few days. Units
-      outside the PIPA scheme get the equivalent inspection and the same report,
-      just without a tag.
 
-      Travel is a single quoted figure. Ask when we're next passing before booking a dedicated trip.
+      The person doing all that is me, Luke. My RPII registration is A10246,
+      Nigel Davis did my training, and my insurance is with GM Imber: £2 million
+      public liability and £2 million professional indemnity.
 
-  - type: icon-links
+
+      Pricing is £50 per inflatable, or £500 for a fleet day, plus the travel
+      figure. Reports arrive as PDFs, with photos, a few days after the visit.
+      Pass or fail, the fee doesn't change, and a failed unit's report tells you
+      exactly what's needed to put it back in service.
+    type: markdown
+  - dark: false
+    compact: false
     intro_content: |
       ## Before you book
     items:
-      - icon: "hugeicons:search-visual"
+      - icon: hugeicons:search-visual
         text: What an inspection actually covers
         url: /inflatable-testing/
-      - icon: "hugeicons:castle-01"
-        text: The equipment we test
+      - icon: hugeicons:castle-01
+        text: The equipment I inspect
         url: /what-we-inspect/
-      - icon: "hugeicons:money-01"
+      - icon: hugeicons:money-01
         text: Prices and fleet day rates
         url: /pricing/
-      - icon: "hugeicons:help-circle"
-        text: Questions we get asked most
+      - icon: hugeicons:help-circle
+        text: Common questions
         url: /faqs/
-      - icon: "hugeicons:maps-location-02"
-        text: Everywhere else we cover
+      - icon: hugeicons:maps-location-02
+        text: Everywhere else I cover
         url: /areas-we-cover/
-      - icon: "hugeicons:calendar-check-in-01"
+      - icon: hugeicons:calendar-check-in-01
         text: Book a date
         url: /contact/
-
-  - type: cta
-    content: |
+    type: icon-links
+  - dark: false
+    compact: false
+    content: >-
       ## Get a price for Northamptonshire and Milton Keynes
 
-      Send a list of what you've got and roughly where it's stored, and you'll
-      get a fixed price and the next free date.
+
+      Message me or ring 07743 568812 with your postcode and the units you've
+      got. You'll get the inspection cost and the travel as one written figure
+      before anything's booked.
     button:
       text: Get a price
       href: /contact/
       variant: secondary
       size: lg
+    type: cta
+permalink: /bouncy-castle-inspections-northamptonshire/
+faqs: []
+gallery: []
 ---
