@@ -1,92 +1,120 @@
 ---
 name: Atherstone
 meta_title: Bouncy Castle Inspections in Atherstone
-meta_description: PIPA testing and RPII inflatable inspections in Atherstone and the CV9 postcode, at the top of Warwickshire. Free travel and mobile testing at your storage.
-permalink: /bouncy-castle-inspections-atherstone/
+meta_description: >-
+  RPII inflatable inspections in Atherstone and CV9 by Luke (A10246). 35 miles
+  up the A5, still Warwickshire, so no travel charge. £50 per inflatable.
+eleventyNavigation: {}
+no_index: false
 blocks:
-  - type: hero
+  - dark: false
+    compact: false
     badge: Warwickshire
-    content: |
+    content: >-
       # Bouncy castle inspections in Atherstone
 
-      Atherstone is right at the top of Warwickshire, about forty-five minutes from us up the A5, and it is the furthest north we go without it counting as a proper trip.
+
+      Atherstone is as far north as Warwickshire goes: 35 miles from Lighthorne
+      Heath, about 56 minutes, finishing up the A5. It's the longest drive I do
+      without charging for travel, because it's still in the county.
     buttons:
       - text: Book an inspection
         href: /contact/
         variant: primary
-      - text: See what it costs
+      - text: Atherstone prices.
         href: /pricing/
         variant: secondary
-
-  - type: split-callout
+    type: hero
+  - dark: false
+    compact: false
     subtitle: Getting to you
-    content: |
-      ## What we cover in Atherstone
+    content: >-
+      ## The top of the county
 
-      We cover CV9 on the same day as Nuneaton and sometimes Tamworth, so if
-      you're up there it's worth asking when that run is next happening rather than
-      booking us out on our own.
 
-      Being on the A5 and close to the Leicestershire and Staffordshire borders means
-      a lot of the operators round here work across three counties. It's not unusual
-      for a fleet based in Atherstone to be hiring into Hinckley one weekend and
-      Tamworth the next.
+      That covers Atherstone and the CV9 villages around it, right up to the
+      Leicestershire and Staffordshire borders. I'll come to your store and
+      inspect there.
+
+
+      Because it's nearly an hour each way, I may suggest a date when I've
+      already got work in Nuneaton or Bedworth, which are on the way. Travel's
+      free whichever day it is. If you're over the border in Leicestershire or
+      Staffordshire, the travel is quoted instead, and those counties have their
+      own pages.
+    reverse: false
     button:
       text: Check the full coverage map
       href: /areas-we-cover/
       variant: secondary
-    figure_icon: "hugeicons:truck-delivery"
+    figure_icon: hugeicons:truck-delivery
     figure_name: Atherstone
-    figure_subtitle: Mobile inspections, we come to you
+    figure_subtitle: 35 miles, about 56 minutes away.
     figure_variant: primary
+    type: split-callout
+  - dark: false
+    compact: false
+    content: >-
+      ## What I check, and what it costs
 
-  - type: markdown
-    content: |
-      ## Who books us in Atherstone
 
-      Hire companies working the three-county border, plus schools and
-      village halls across CV9.
+      Each unit goes through BS EN 14960-1:2019 properly. I measure the platform
+      and wall heights, check every anchor point and its webbing, look for worn
+      stitching and fabric along every seam, and put a manometer on the unit to
+      read the pressure. The blower gets looked at too: the fan guard, the
+      non-return flap, and a PAT test on it and its lead, at no extra charge.
 
-      Whatever you've got, the inspection is the same: over 140 check points on
-      a standard castle, worked through against BS EN 14960-1:2019, with the tag
-      fitted before we leave and the report emailed within a few days. Units
-      outside the PIPA scheme get the equivalent inspection and the same report,
-      just without a tag.
 
-      Travel across Warwickshire is free. Grouping Atherstone with Nuneaton makes the day work properly for both of us.
+      The inspector is me, Luke, registered with RPII as A10246. Nigel Davis,
+      RPII's Technical Director, trained me, and GM Imber insures me for £2
+      million public liability and £2 million professional indemnity.
 
-  - type: icon-links
+
+      It's £50 per inflatable, or £500 for a fleet day, with nothing on top for
+      travel in CV9. You'll have a PDF report with photos by email a few days
+      afterwards. A failed unit costs the same as a pass, and the report says
+      plainly what needs doing to fix it.
+    type: markdown
+  - dark: false
+    compact: false
     intro_content: |
       ## Before you book
     items:
-      - icon: "hugeicons:search-visual"
+      - icon: hugeicons:search-visual
         text: What an inspection actually covers
         url: /inflatable-testing/
-      - icon: "hugeicons:castle-01"
-        text: The equipment we test
+      - icon: hugeicons:castle-01
+        text: The equipment I inspect
         url: /what-we-inspect/
-      - icon: "hugeicons:money-01"
+      - icon: hugeicons:money-01
         text: Prices and fleet day rates
         url: /pricing/
-      - icon: "hugeicons:help-circle"
-        text: Questions we get asked most
+      - icon: hugeicons:help-circle
+        text: Common questions
         url: /faqs/
-      - icon: "hugeicons:maps-location-02"
-        text: Everywhere else we cover
+      - icon: hugeicons:maps-location-02
+        text: Everywhere else I cover
         url: /areas-we-cover/
-      - icon: "hugeicons:calendar-check-in-01"
+      - icon: hugeicons:calendar-check-in-01
         text: Book a date
         url: /contact/
-
-  - type: cta
-    content: |
+    type: icon-links
+  - dark: false
+    compact: false
+    content: >-
       ## Get a price for Atherstone
 
-      Send a list of what you've got and roughly where it's stored, and you'll
-      get a fixed price and the next free date.
+
+      Message me or ring 07743 568812 with what you've got in CV9. I'll send a
+      price in writing and a date, usually tied in with other work up that end
+      so it stays free.
     button:
       text: Get a price
       href: /contact/
       variant: secondary
       size: lg
+    type: cta
+permalink: /bouncy-castle-inspections-atherstone/
+faqs: []
+gallery: []
 ---
