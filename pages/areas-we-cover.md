@@ -21,8 +21,11 @@ blocks:
       I come to your unit, yard or storage. I'm Luke, an RPII registered
       inspector (A10246), based at Lighthorne Heath in Warwickshire, where
       travel is free. I also cover the East and West Midlands, plus Oxfordshire,
-      Gloucestershire and Milton Keynes. Every area below has its own page with
-      the distance and the travel terms.
+      Gloucestershire and Milton Keynes. Wherever you are, the inspection is the
+      same one I was trained to do by Nigel Davis, RPII's Technical Director: BS
+      EN 14960-1:2019 checks on every anchor point, the platform and wall
+      heights, the seams and a manometer pressure reading. Every area below has
+      its own page with the distance and the travel terms.
     buttons: []
     type: hero
   - dark: false
@@ -39,7 +42,7 @@ blocks:
 
       Travel is free across Warwickshire, so a single unit is worth booking on
       its own at £50. You don't need to wait until you've got a fleet. Southam
-      is ten minutes away, Leamington about twenty and Stratford about 24. Rugby
+      is about 17 minutes, Leamington about twenty and Stratford about 24. Rugby
       is the long end at around thirty-five minutes, so if you can, group it
       with another job nearby.
     reverse: false
