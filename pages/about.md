@@ -1,16 +1,15 @@
 ---
 name: About
 meta_title: About Midland Play Inspections
-meta_description: Midland Play Inspections is run by Luke, who has hired
-  inflatables out across Warwickshire since 2011. An inspector who runs a fleet
-  of his own.
-permalink: /about/
+meta_description: >-
+  Midland Play Inspections is run by Luke, who has hired inflatables out across
+  Warwickshire since 2011. An inspector who runs a fleet of his own.
 eleventyNavigation:
   key: About
   order: 6
+no_index: false
 blocks:
-  - type: hero
-    dark: false
+  - dark: false
     compact: false
     badge: About us
     content: |-
@@ -18,8 +17,9 @@ blocks:
 
       Midland Play Inspections was set up by Luke, who has been hiring
       inflatables out across Warwickshire since 2011.
-  - type: split-callout
-    dark: false
+    buttons: []
+    type: hero
+  - dark: false
     compact: false
     subtitle: Why this exists
     content: |-
@@ -39,44 +39,51 @@ blocks:
       operator: someone who turns up when they said, explains what they found,
       and gets the paperwork over quickly enough to be useful.
     reverse: false
+    button: {}
     figure_icon: hugeicons:castle-01
     figure_name: Hiring since 2011
     figure_subtitle: Inspecting with an operator's eye
     figure_variant: primary
-  - type: features
-    dark: false
+    type: split-callout
+  - dark: false
     compact: false
     items:
       - icon: hugeicons:clock-01
         name: We turn up
-        description: A confirmed date is a confirmed date. If something changes you'll
-          hear it from us first, not after you've waited in.
+        description: >-
+          A confirmed date is a confirmed date. If something changes you'll hear
+          it from us first, not after you've waited in.
       - icon: hugeicons:message-01
         name: Plain English
-        description: No standards-speak. If a unit fails you'll understand why, and what
+        description: >-
+          No standards-speak. If a unit fails you'll understand why, and what
           will fix it, before we leave.
       - icon: hugeicons:mail-send-01
         name: Fast paperwork
-        description: Reports out within days, not weeks. You can't sell a booking on a
+        description: >-
+          Reports out within days, not weeks. You can't sell a booking on a
           report that hasn't arrived.
       - icon: hugeicons:shield-01
         name: No favours
-        description: Nothing gets a pass it hasn't earned. A pass that's handed out
-          cheaply is worth nothing to anyone holding one.
+        description: >-
+          Nothing gets a pass it hasn't earned. A pass that's handed out cheaply
+          is worth nothing to anyone holding one.
       - icon: hugeicons:calendar-03
         name: We work round the season
-        description: Winter and midweek dates, because nobody wants their best castle
-          off the road on an August Saturday.
+        description: >-
+          Winter and midweek dates, because nobody wants their best castle off
+          the road on an August Saturday.
       - icon: hugeicons:money-01
         name: The price is the price
-        description: A fixed figure in writing before we set off, with travel in it. No
+        description: >-
+          A fixed figure in writing before we set off, with travel in it. No
           call-out charge and nothing added on the day.
     intro_content: |+
       ## How we work
 
     center: false
-  - type: split-full
-    dark: false
+    type: features
+  - dark: false
     compact: false
     variant: dark-right
     left_content: |-
@@ -85,6 +92,7 @@ blocks:
       Lighthorne Heath, just outside Leamington Spa, Warwickshire. It puts
       Coventry, Birmingham, Rugby, Stratford and Banbury all inside an easy
       run, and most of the Midlands within a morning.
+    left_button: {}
     right_content: |-
       ## The hire business
 
@@ -95,8 +103,8 @@ blocks:
       text: Visit Best Party Hire
       href: https://www.bestpartyhire.com/
       variant: secondary
-  - type: cta
-    dark: false
+    type: split-full
+  - dark: false
     compact: false
     content: |-
       ## Let's get your fleet sorted
@@ -108,5 +116,14 @@ blocks:
       href: /contact/
       variant: secondary
       size: lg
-no_index: false
+    type: cta
+  - dark: false
+    compact: false
+    reverse: false
+    button: {}
+    figure_src: /images/finger-probe-test-on-fan.jpg
+    type: split-image
+permalink: /about/
+faqs: []
+gallery: []
 ---
