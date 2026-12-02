@@ -55,6 +55,15 @@ blocks:
       readings and photos instead of a tag. The 30 or so inflatables in my own
       Best Party Hire fleet are inspected exactly the same way, so a report, not
       a tag, is what I'd hand over for my own kit too.
+
+
+      Here's what goes in that report for each unit: the make, serial number and
+      a photo, its measurements, every anchor point, the seams and fabric, the
+      blower and lead PAT result, and a manometer pressure reading. When I
+      inspected an Airquee adult castle from my own fleet, it read 1.3 kPa
+      against a 1 kPa minimum, and its inflation tube measured over 1.2 metres.
+      Both figures went in the report, so anyone reading it sees the numbers,
+      not just a tick.
     type: markdown
   - dark: false
     compact: false
