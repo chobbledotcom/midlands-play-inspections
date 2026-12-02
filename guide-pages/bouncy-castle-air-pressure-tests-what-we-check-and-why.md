@@ -1,137 +1,152 @@
 ---
-name: Bouncy Castle Air Pressure Tests.
+name: "Bouncy Castle Air Pressure Tests: What I Check and Why"
+subtitle: >-
+  How I measure a bouncy castle’s internal air pressure with a manometer, what
+  the reading should be, and why it matters.
 guide-category: guide-categories/inflatable-safety-tests.md
-subtitle: How we measure a bouncy castle’s internal air pressure and why it
-  matters for safe use.
 order: 1
+faqs: []
+gallery: []
 blocks:
-  - type: guide-header
-    dark: false
+  - dark: false
     compact: false
-  - type: guide-navigation
-    dark: false
+    type: guide-header
+  - dark: false
     compact: false
-  - type: markdown
-    dark: false
+    type: guide-navigation
+  - dark: false
     compact: false
     content: >-
       Written by [Luke](https://www.midlandplayinspections.co.uk/about/)
 
 
       An air pressure test measures the pressure inside an inflated bouncy
-      castle using a manometer. It helps us check whether the inflatable is
-      operating at the pressure it needs to support users and maintain its
-      shape.
+      castle using a manometer. It tells you whether the castle is running at
+      the pressure it needs to hold its shape and take the weight of the people
+      on it.
 
 
-      At [Midland Play
-      Inspections](https://www.midlandplayinspections.co.uk/contact/), we check
-      internal air pressure as part of our [inflatable safety
-      inspections.](https://www.midlandplayinspections.co.uk/what-we-inspect/)
-  - type: markdown
-    dark: false
+      I take a pressure reading on every unit as part of an [RPII
+      inspection](https://www.midlandplayinspections.co.uk/what-we-inspect/) (my
+      registration is A10246), and I've been setting up hire castles since 2011,
+      when I started Best Party Hire. A castle that looks fully up can still be
+      soft, and the manometer is the only way to know.
+    type: markdown
+  - dark: false
     compact: false
     content: >-
       ## Why does air pressure matter?
 
 
-      ### Helping prevent bottoming out
+      ### Stopping users bottoming out
 
 
-      Bottoming out happens when a user compresses the inflatable bed enough to
-      hit the ground beneath it. A castle may look inflated but still have
-      insufficient pressure to cushion users properly.
+      Bottoming out is when someone bouncing presses the bed down far enough to
+      hit the ground underneath. A castle can look inflated and still not have
+      the pressure to cushion them properly.
 
 
-      The pressure inside a bouncy castle or any inflatable where users will be
-      on or under the equipment must be above 1kpa. Apart form a couple of
-      inflatable types, like air mountains.
+      ### Holding up the walls
 
 
-      ### Supporting the walls and barriers
-
-
-      Internal pressure helps the inflatable bed, walls and retaining barriers
-      maintain their intended shape and firmness.
-
-
-      Low pressure can allow users to fall out of the inflatable or pull down
-      the walls on to other users.
-  - type: markdown
-    dark: false
+      Internal pressure keeps the bed, walls and barriers at their intended
+      shape and firmness. With too little, the walls sag, so a child can fall
+      out over them or pull them down onto other children.
+    type: markdown
+  - dark: false
     compact: false
     content: >-
-      ## How do we measure the pressure?
+      ## How do I measure the pressure?
 
 
-      We use a manometer, an instrument designed to measure pressure. We insert
-      the tube inside the inflatable, normally by the zip area.
+      With a manometer, an instrument made for measuring low air pressures. With
+      the blower running and nobody on the castle, I put the manometer's tube
+      inside the unit, usually through the zip area, and read the figure in
+      kilopascals (kPa).
 
 
       ## What pressure should a bouncy castle have?
 
 
-      Always check the manufacturer’s operating manual for the pressure
-      requirements of the particular inflatable. HSE says an inflatable should
-      not be used below the manufacturer’s minimum pressure or above its
-      specified maximum.
+      The manufacturer's manual comes first. [HSE's guidance on
+      inflatables](https://www.hse.gov.uk/entertainment/fairgrounds/inflatables.htm)
+      says no inflatable should be used below its minimum pressure, and that
+      minimum is set by the manufacturer.
 
 
-      You may see 1 kPa, mentioned in discussions about inflatable testing. That
-      figure should not be treated as a universal pass mark for every
-      inflatable.
-
-
-      The correct reading must be considered alongside the inflatable’s design,
-      operating instructions and applicable inspection requirements.
-  - type: markdown
-    dark: false
+      For most castles with a bouncing bed, the minimum I check against is 1
+      kPa. A few types, such as air mountains, work differently and have their
+      own figures, which is why 1 kPa isn't a pass mark for every inflatable. If
+      a manual gives a higher minimum than 1 kPa, the manual's figure is the one
+      that counts.
+    type: markdown
+  - dark: false
     compact: false
-    content: |-
+    content: >-
       ## A real air pressure test
 
-      During a [recent inspection](https://www.midlandplayinspections.co.uk/clients/best-party-hire/), we measured 1.3 kPa inside an adult bouncy castle. For that particular castle, the minimum pressure we were checking against was 1 kPa, so it passed the pressure check.
+
+      When I inspected the adult Airquee castle from the [Best Party Hire
+      fleet](https://www.midlandplayinspections.co.uk/clients/best-party-hire/),
+      the manometer read 1.3 kPa. The minimum for that castle is 1 kPa, so it
+      passed the pressure check comfortably. Its inflation tube measured over
+      1.2 metres, which went in the report alongside the reading.
+
 
       ## What can cause low pressure?
 
-      A low reading can prompt further investigation into the inflatable and its blower setup. Possible causes include:
 
-      - Air escaping through damaged fabric or seams.
-      - Deflation openings that have not been properly closed.
-      - A loose or poorly secured blower connection.
-      - An obstructed inflation tube.
-      - An unsuitable or poorly performing blower.
+      A low reading means something needs looking into. The usual causes are:
 
-      The pressure reading helps identify a problem, but it does not diagnose the cause on its own.
-  - type: markdown
-    dark: false
+
+      - air escaping through damaged fabric or seams
+
+      - deflation openings that haven't been closed properly
+
+      - a loose or badly secured blower connection
+
+      - a blocked or kinked inflation tube
+
+      - the wrong blower for the unit, or one that isn't performing
+
+
+      The reading tells you there's a problem, but not what it is. That takes a
+      proper look round the unit and the blower.
+    type: markdown
+  - dark: false
     compact: false
     content: >-
       ## Should pressure be checked between annual inspections?
 
 
-      Yes a manometer should be used when an inflatable is set up. If suitable
-      measuring equipment is unavailable, the inflatable should not be operated.
+      Yes. HSE says regular pressure readings should be taken with a manometer
+      or similar device and written down, and that if you don't have one, the
+      inflatable shouldn't be used. In practice that means a reading every time
+      it's set up.
 
 
-      An annual inspection records the condition at the time of testing.
-      Operators still need to check the equipment during everyday use.
-  - type: cta
-    dark: false
+      An annual inspection records the castle's condition on the day. Checking
+      it in everyday use is down to the operator, along with the anchoring (my
+      [anchoring
+      guide](https://www.midlandplayinspections.co.uk/guides/inflatable-safety-tests/how-should-a-bouncy-castle-be-anchored/)
+      covers that).
+    type: markdown
+  - dark: false
     compact: false
     content: >-
       ## Book an inflatable safety inspection
 
 
-      Midland Play Inspections provides inflatable safety inspections across the
-      Midlands, including internal air pressure checks.
+      A manometer reading is part of the inspection on each unit, and it goes
+      into the PDF report with photos. Single units are £50; a full day covering
+      ten to twelve is £500.
 
 
-      Get in touch to arrange an inspection for your bouncy castle or inflatable
-      fleet.
+      To book, call 07743 568812.
     button:
       text: Book an inspection
       href: /contact/
       variant: secondary
       size: lg
+    type: cta
 ---
