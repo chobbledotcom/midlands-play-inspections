@@ -1,69 +1,98 @@
 ---
+thumbnail: /images/news/site-update-launch.svg
 name: The site is up
+date: 2026-10-14
 subtitle: Launch
 meta_title: The New Midland Play Inspections Site
-meta_description: The new site is up, covering RPII testing and annual
-  inflatable inspections across the Midlands. What is on it and where to look.
-thumbnail: /images/news/site-update-launch.svg
+meta_description: >-
+  The new Midland Play Inspections site: RPII inflatable inspections by Luke
+  (A10246), £50 per unit, free travel in Warwickshire. What's on it.
+no_index: false
+faqs: []
+gallery: []
 blocks:
-  - type: include
-    dark: false
+  - dark: false
     compact: false
     file: news-post-header.html
-  - type: news-meta
-    dark: false
+    type: include
+  - dark: false
     compact: false
-  - type: markdown
-    dark: false
+    type: news-meta
+  - dark: false
     compact: false
     content: >-
-      The site went up today. It was put together on the Chobble template,
-      which  
-
-      handles the technical side.
+      Written by [Luke](https://www.midlandplayinspections.co.uk/about/)
 
 
-      What is on it so far: pages on what we inspect, what an [inflatable
-      safety](https://www.midlandplayinspections.co.uk/what-we-inspect/)  
-
-      [check
-      involves](https://www.midlandplayinspections.co.uk/what-we-inspect/), what
-      RPII testing is for, the prices, and the questions  
-
-      people ask before booking. The [pricing
-      page](https://www.midlandplayinspections.co.uk/pricing/) carries guide
-      figures for  
-
-      single units and a day rate for fleet work, with the final number always  
-
-      agreed before we set out. There are twenty-one area pages behind the  
-
-      coverage section too, one for each town and county we named, with the  
-
-      drive from Lighthorne Heath on each.
+      The site went up today. It's built on the Chobble template, which handles
+      the technical side, so I can concentrate on what's written on it.
 
 
-      This blog will work as a log of what changes here. When a page goes up or
+      ## Who's behind it
 
-      a guide gets written, it gets a line below. The odd job will get a
 
-      write-up of its own once we have asked the people involved whether they
+      I'm Luke. I've run Best Party Hire since 2011, and I inspect its 30 or so
+      inflatables myself. Midland Play Inspections is me doing the same job for
+      other operators, as an RPII registered inspector (A10246), trained by
+      Nigel Davis. Every inspection is mine, done to BS EN 14960-1:2019, and
+      each unit gets a PDF report with photos and readings. I don't fit tags.
 
-      mind being mentioned.
-  - type: split-callout
-    dark: false
+
+      ## What's on the site
+
+
+      - [What I
+      inspect](https://www.midlandplayinspections.co.uk/what-we-inspect/):
+      castles, slides, obstacle courses, disco domes, and the units outside the
+      standard that get a bespoke inspection.
+
+      - [What an inspection
+      involves](https://www.midlandplayinspections.co.uk/inflatable-testing/):
+      the checks, one by one.
+
+      - [Prices](https://www.midlandplayinspections.co.uk/pricing/): £50 per
+      inflatable, or £500 plus travel for a fleet day, with the blower PAT test
+      included. The final figure is agreed before I set out.
+
+      - [Areas I
+      cover](https://www.midlandplayinspections.co.uk/areas-we-cover/): a page
+      for each town and county, with the drive from Lighthorne Heath. Travel is
+      free within Warwickshire and quoted elsewhere.
+
+      - [Guides](https://www.midlandplayinspections.co.uk/guides/): plain
+      answers on anchoring, air pressure, PAT testing, tags and paperwork.
+
+
+      ## What this blog is for
+
+
+      It's a log of what changes here: new pages, new guides, and write-ups of
+      real inspections, with the operator named only once they've said they're
+      happy to be. The first write-up is my own fleet. [The Best Party Hire
+      inspections](https://www.midlandplayinspections.co.uk/clients/best-party-hire/)
+      include an Airquee adult castle that read 1.3 kPa against a 1 kPa minimum,
+      with an inflation tube over 1.2 metres long.
+
+
+      If you've got kit coming up for its annual, [get in
+      touch](https://www.midlandplayinspections.co.uk/contact/) or ring 07743
+      568812.
+    type: markdown
+  - dark: false
     compact: false
     subtitle: Looking for a castle rather than an inspector
-    content: |-
+    content: >-
       ## The other family business
 
-      If you landed here because you want a bouncy castle for a party rather
-      than an inspection, you want Best Party Hire. They are a family hire
-      business covering Leamington, Warwick, Kenilworth, Southam and the
-      villages round about, going since 2011.
 
-      Full disclosure, it is the same family. Luke runs both. It is why we know
-      what a hire season does to a fleet.
+      If you landed here because you want a bouncy castle for a party rather
+      than an inspection, you want Best Party Hire, my family hire business
+      covering Leamington, Warwick, Kenilworth, Southam and the villages round
+      about since 2011.
+
+
+      Full disclosure: I run both. It's why I know what a hire season does to a
+      fleet.
     reverse: false
     button:
       text: Visit Best Party Hire
@@ -73,6 +102,5 @@ blocks:
     figure_name: Best Party Hire
     figure_subtitle: Bouncy castle hire, Warwickshire
     figure_variant: primary
-date: 2026-10-14
-no_index: false
+    type: split-callout
 ---
