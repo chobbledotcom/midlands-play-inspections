@@ -1,0 +1,20 @@
+{%- comment -%}
+  Overrides the template's version so a split block with no content is a no-op.
+  Pages CMS saves a newly added split-* block before its content field is
+  filled in, and the template passes the missing value straight to
+  renderContent, which throws "Input data should be a String" and fails the
+  build. An empty subtitle or button was already skipped by the template.
+{%- endcomment -%}
+
+<article class="stack" data-reveal="{{ reveal_content }}">
+  {%- if block.subtitle -%}
+    <p class="text-muted">{{ block.subtitle }}</p>
+  {%- endif -%}
+  {%- if block.content -%}
+    <div class="prose">{{ block.content | renderContent: "md" }}</div>
+  {%- endif -%}
+  {%- if block.button -%}
+    {%- assign btn_variant = block.button.variant | default: "secondary" -%}
+    {%- include "design-system/button.html", text: block.button.text, href: block.button.href, variant: btn_variant -%}
+  {%- endif -%}
+</article>
