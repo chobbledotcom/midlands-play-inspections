@@ -1,93 +1,129 @@
 ---
 name: Leamington Spa
 meta_title: Bouncy Castle Inspections in Leamington Spa
-meta_description: PIPA testing and RPII inflatable inspections in Leamington Spa and the CV31 and CV32 postcodes. We come to you, and travel is free across Warwickshire.
-permalink: /bouncy-castle-inspections-leamington-spa/
+meta_description: >-
+  RPII inflatable inspections in Leamington Spa, CV31 and CV32, by Luke
+  (A10246). I'm 8 miles away, so travel is free and one unit is just £50.
+eleventyNavigation: {}
+no_index: false
 blocks:
-  - type: hero
+  - dark: false
+    compact: false
     badge: Warwickshire
-    content: |
+    content: >-
       # Bouncy castle inspections in Leamington Spa
 
-      We're about eight miles down the road at Lighthorne Heath, so Leamington is the closest town on our list and the one we know best.
+
+      Lighthorne Heath is 8 miles from Leamington, about 15 minutes in the van.
+      It's the closest town I cover, and it's where Best Party Hire has done
+      more jobs than anywhere else.
     buttons:
       - text: Book an inspection
         href: /contact/
         variant: primary
-      - text: See what it costs
+      - text: Leamington prices.
         href: /pricing/
         variant: secondary
-
-  - type: split-callout
+    type: hero
+  - dark: false
+    compact: false
     subtitle: Getting to you
-    content: |
-      ## What we cover in Leamington Spa
+    content: >-
+      ## Home ground
 
-      Leamington is roughly twenty minutes from us on the B4100 or the A452,
-      which means a single unit is worth coming out for. You don't have to wait until
-      you've got six castles stacked up before it's worth our while.
 
-      We know the hire trade round here because we're part of it. The family hire
-      business works Leamington, Warwick, Kenilworth and Southam most weekends, so we
-      have a fair idea what gets booked in CV31 and CV32, what it gets used on, and
-      which village halls have a doorway you can't get a 15ft castle through.
+      Best Party Hire has done thousands of jobs in Leamington since 2011. The
+      halls I've set up in most are Cubbington Village Hall, St Mary's Church
+      Hall and the SYDNI Centre, and plenty of back gardens across CV31 and CV32
+      besides. So I know the kit from the hiring side as well as from the
+      inspecting side.
+
+
+      Being this close, travel is free and a single unit is worth the trip.
+      There's no minimum, so one castle is £50, and £500 covers a full day for
+      ten to twelve.
+    reverse: false
     button:
       text: Check the full coverage map
       href: /areas-we-cover/
       variant: secondary
-    figure_icon: "hugeicons:truck-delivery"
+    figure_icon: hugeicons:truck-delivery
     figure_name: Leamington Spa
-    figure_subtitle: Mobile inspections, we come to you
+    figure_subtitle: 8 miles, about 15 minutes.
     figure_variant: primary
+    type: split-callout
+  - dark: false
+    compact: false
+    content: >-
+      ## How an inspection goes
 
-  - type: markdown
-    content: |
-      ## Who books us in Leamington Spa
 
-      Most of what we do in Leamington is hire companies wanting their annual
-      inspections done before the season, plus a steady trickle of schools, nurseries
-      and church halls that own a soft play set and need a report for the file.
+      1. I inflate the unit where it's stored and give it time to settle to
+      working pressure.
 
-      Whatever you've got, the inspection is the same: over 140 check points on
-      a standard castle, worked through against BS EN 14960-1:2019, with the tag
-      fitted before we leave and the report emailed within a few days. Units
-      outside the PIPA scheme get the equivalent inspection and the same report,
-      just without a tag.
+      2. I take a manometer reading and measure the platform height and the
+      walls against it, as BS EN 14960-1:2019 sets out.
 
-      If you're inside the town, travel is free and we can usually fit a single unit in around a bigger job.
+      3. I check every anchor point and its fitting, then go over the seams,
+      fabric and any repairs.
 
-  - type: icon-links
+      4. The blower gets a finger probe on its air intake and a PAT test with
+      its lead, included in the price.
+
+      5. A few days later the PDF report arrives, one section per unit, with
+      photos and every reading.
+
+
+      The inspection is RPII, under my registration A10246, and Nigel Davis,
+      RPII's Technical Director, did my training. GM Imber insures me for £2
+      million each of public liability and professional indemnity. I don't fit
+      PIPA tags. An RPII inspection is the same inspection to the same standard,
+      so if a venue asks for a tag, show them the PDF report. That's the
+      paperwork they accept.
+
+
+      If a unit fails, the price doesn't change. The report explains each fault
+      and what has to be done before the unit can be hired again.
+    type: markdown
+  - dark: false
+    compact: false
     intro_content: |
       ## Before you book
     items:
-      - icon: "hugeicons:search-visual"
+      - icon: hugeicons:search-visual
         text: What an inspection actually covers
         url: /inflatable-testing/
-      - icon: "hugeicons:castle-01"
-        text: The equipment we test
+      - icon: hugeicons:castle-01
+        text: The equipment I inspect
         url: /what-we-inspect/
-      - icon: "hugeicons:money-01"
+      - icon: hugeicons:money-01
         text: Prices and fleet day rates
         url: /pricing/
-      - icon: "hugeicons:help-circle"
-        text: Questions we get asked most
+      - icon: hugeicons:help-circle
+        text: Common questions
         url: /faqs/
-      - icon: "hugeicons:maps-location-02"
-        text: Everywhere else we cover
+      - icon: hugeicons:maps-location-02
+        text: Further afield
         url: /areas-we-cover/
-      - icon: "hugeicons:calendar-check-in-01"
+      - icon: hugeicons:calendar-check-in-01
         text: Book a date
         url: /contact/
+    type: icon-links
+  - dark: false
+    compact: false
+    content: >-
+      ## Book a Leamington inspection
 
-  - type: cta
-    content: |
-      ## Get a price for Leamington Spa
 
-      Send a list of what you've got and roughly where it's stored, and you'll
-      get a fixed price and the next free date.
+      Call 07743 568812, or send a message listing what needs doing, and I'll
+      offer you a date. Being local, it's easy to fit you in around other work.
     button:
       text: Get a price
       href: /contact/
       variant: secondary
       size: lg
+    type: cta
+permalink: /bouncy-castle-inspections-leamington-spa/
+faqs: []
+gallery: []
 ---
