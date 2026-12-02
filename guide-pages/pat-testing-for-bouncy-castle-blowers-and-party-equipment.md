@@ -23,7 +23,8 @@ blocks:
       electricity, usually outdoors, on damp grass, with children a few feet
       away. I've been running blowers at Best Party Hire jobs since 2011, and at
       an RPII inspection (I'm registered as A10246) the blower gets as much
-      attention as the castle.
+      attention as the castle. Some of my own blowers have failed PAT tests
+      after years of hire use, so I don't treat it as a box to tick.
 
 
       The short answer: PAT testing itself isn't a legal requirement, but
@@ -60,7 +61,8 @@ blocks:
       ## The three levels of checking
 
 
-      HSE describes three levels, and each one catches different problems:
+      There are three levels of checking, as HSE sets them out, and each catches
+      different problems:
 
 
       - **User checks.** A quick look before every use: plug, cable, casing and
@@ -74,8 +76,8 @@ blocks:
       see, such as a broken earth or insulation that's breaking down.
 
 
-      HSE points out that some faults can only be found by looking, not by
-      testing, so a proper PAT test always starts with a visual check.
+      Some faults only show up when you look, not when you test, so a proper PAT
+      test always starts with a visual check.
     type: markdown
   - dark: false
     compact: false
@@ -91,7 +93,8 @@ blocks:
       A bouncy castle blower is at the hard end of that. It's lifted in and out
       of vans, used outdoors, run for six or eight hours at a party, and plugged
       into whatever supply the venue has. It needs checking far more often than
-      a desk lamp in an office.
+      a desk lamp in an office, and it wears with age: the blowers of mine that
+      have failed were ones that had done years of hire work.
 
 
       As a minimum, have your blowers and leads PAT tested every year, and give
@@ -128,37 +131,25 @@ blocks:
   - dark: false
     compact: false
     content: >-
-      ## Extension leads and cable reels
+      ## Leads, labels and new kit
 
 
       Leads get forgotten, but they take as much punishment as the blower:
       trodden on, run over, dragged across wet grass. Check them as carefully,
-      and include them in your PAT testing.
+      include them in your PAT testing, and unwind a cable reel fully before
+      running a blower off it, because a reel left partly wound can overheat
+      under load.
 
 
-      When you run a blower off a cable reel, unwind it fully. A reel left
-      partly wound can overheat under load.
-    type: markdown
-  - dark: false
-    compact: false
-    content: >-
-      ## Labels and records
+      Labels and records aren't a legal requirement, according to HSE's FAQs,
+      but both are worth having. A sticker shows anyone at a glance that an item
+      has been tested and when, and the record is what you'll be asked for if
+      anything goes wrong.
 
 
-      HSE says there's no legal requirement to label tested equipment or keep
-      records. Both are still worth doing. A sticker shows anyone at a glance
-      that an item has been tested and when, and a record shows you have a
-      system. It's what you'll be asked for if anything goes wrong.
-    type: markdown
-  - dark: false
-    compact: false
-    content: >-
-      ## Does new equipment need a PAT test?
-
-
-      No. HSE says new equipment should be supplied safe and doesn't normally
-      need a formal PAT test before it's used. Give it a visual check for
-      transit damage, and bring it into your normal testing after that.
+      Brand-new equipment shouldn't need a formal PAT test before first use, as
+      long as it's supplied safe. Look it over for transit damage, then bring it
+      into your normal testing.
     type: markdown
   - dark: false
     compact: false
@@ -166,8 +157,8 @@ blocks:
       ## Daily blower checks
 
 
-      Alongside the electrics, HSE expects you to check the blower every day
-      it's used:
+      Alongside the electrics, give the blower these checks every day it's used
+      (they're from HSE's inflatables guidance):
 
 
       - the fan blades are clear of grass and debris
