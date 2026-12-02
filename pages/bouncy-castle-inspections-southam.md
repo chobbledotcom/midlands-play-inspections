@@ -69,8 +69,8 @@ blocks:
 
 
       £50 per inflatable, no travel charge in Southam, and £500 if you'd rather
-      have a full fleet day. A unit that fails is charged the same, since you
-      still get the report, and that report spells out each fault and the repair
+      have a full fleet day. A unit that fails is charged the same, as the
+      report still has to be done, and it spells out each fault and the repair
       it needs. Being this close, popping back to re-check a repair is rarely a
       problem.
     type: markdown
